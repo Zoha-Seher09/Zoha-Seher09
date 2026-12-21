@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zoha Seher — Python Full-Stack & Applied AI Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <a href="index.html" class="logo">Zoha<span>.dev</span></a>
+        <nav>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="badge"><span class="dot"></span> Available for Full-Time Remote Roles</div>
+            <h1>Hi, I'm <span class="gradient-text">Zoha Seher</span></h1>
+            <p class="subtitle">I build <span id="typed-text" class="typed"></span><span class="cursor">|</span></p>
+            <p class="hero-desc">
+                Final-year Software Engineering student specializing in Python/Flask backends, Manifest V3 Chrome extensions, data pipelines, and applied AI tools built with strict data-accuracy standards.
+            </p>
+            <div class="cta-group">
+                <a href="#projects" class="btn btn-primary">Explore My Work</a>
+                <a href="https://github.com/Zoha-Seher09" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
+                <button class="btn btn-ghost" onclick="copyEmail()">Copy Email</button>
+            </div>
+            <div id="toast" class="toast">Email copied to clipboard!</div>
+        </section>
+
+        <!-- Stats Bar -->
+        <section class="stats">
+            <div class="stat-card">
+                <h3>25 yrs</h3>
+                <p>Climate Data Analyzed<br>(TrendMatrix AI)</p>
+            </div>
+            <div class="stat-card">
+                <h3>3+</h3>
+                <p>Marketplaces Scraped<br>(Amazon, Etsy, eBay)</p>
+            </div>
+            <div class="stat-card">
+                <h3>NASA 2026</h3>
+                <p>Space Apps Challenge<br>Builder</p>
+            </div>
+        </section>
+
+        <!-- Interactive Projects Section -->
+        <section id="projects" class="section">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="backend">Backend & APIs</button>
+                    <button class="filter-btn" data-filter="ai">AI & Data</button>
+                    <button class="filter-btn" data-filter="extension">Extensions</button>
+                </div>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card" data-category="backend extension">
+                    <div class="card-top">
+                        <span class="tag tag-private">Private Client Project</span>
+                        <span class="tag">Manifest V3</span>
+                    </div>
+                    <h3>Marketplace Tracker</h3>
+                    <p>Multi-marketplace Chrome extension & Flask/SQLite backend tracking pricing, median values, Buy Box sellers, and fulfillment history (FBA/FBM/Amazon) across Amazon, Etsy, and eBay.</p>
+                    <ul class="tech-list">
+                        <li>Python</li><li>Flask</li><li>SQLite</li><li>DOM Scraping</li><li>JSON-LD</li>
+                    </ul>
+                    <div class="card-actions">
+                        <button class="btn btn-small btn-primary" onclick="openModal('marketplace')">View Architecture</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="backend ai">
+                    <div class="card-top">
+                        <span class="tag tag-award">NASA Space Apps 2026</span>
+                        <span class="tag">Live Repo</span>
+                    </div>
+                    <h3>TrendMatrix AI</h3>
+                    <p>Earth systems trend intelligence platform analyzing 25 years (2001–2025) of NASA POWER daily observations across five environmental variables with offline cached fallbacks.</p>
+                    <ul class="tech-list">
+                        <li>Python</li><li>Flask</li><li>Globe.gl</li><li>Plotly</li><li>Gemini API</li>
+                    </ul>
+                    <div class="card-actions">
+                        <a href="https://github.com/Zoha-Seher09/TrendMatrix-AI" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-primary">View Repo</a>
+                        <button class="btn btn-small btn-secondary" onclick="openModal('trendmatrix')">Details</button>
+                    </div>
+                </article>
+
+                <article class="project-card" data-category="backend">
+                    <div class="card-top">
+                        <span class="tag">Open Source</span>
+                        <span class="tag">Static Web</span>
+                    </div>
+                    <h3>Engineering Portfolio</h3>
+                    <p>Migrated from a Flask Jinja2 template app to a fast, zero-dependency interactive static site optimized for GitHub Pages deployment.</p>
+                    <ul class="tech-list">
+                        <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>GitHub Pages</li>
+                    </ul>
+                    <div class="card-actions">
+                        <a href="https://github.com/Zoha-Seher09" target="_blank" rel="noopener noreferrer" class="btn btn-small btn-secondary">GitHub Profile</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <h2>Technical Stack</h2>
+            <div class="skills-grid">
+                <div class="skill-group">
+                    <h3>Backend & Automation</h3>
+                    <p>Python, Flask, REST APIs, Chrome Extensions (Manifest V3), DOM Scraping, JSON-LD / Regex Parsing</p>
+                </div>
+                <div class="skill-group">
+                    <h3>AI & Data Science</h3>
+                    <p>Pandas, NumPy, SciPy, Statsmodels, Plotly, Globe.gl, Google Gemini API</p>
+                </div>
+                <div class="skill-group">
+                    <h3>Databases & Tools</h3>
+                    <p>SQL, SQLite, PostgreSQL, HTML, CSS, JavaScript, Git & GitHub</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-box">
+            <h2>Let's Build Something Useful</h2>
+            <p>Looking for a reliable backend/AI engineer who cares about clean architecture and real data accuracy? I'm available for full-time remote roles and contracts.</p>
+            <div class="cta-group center">
+                <a href="https://github.com/Zoha-Seher09" target="_blank" rel="noopener noreferrer" class="btn btn-primary">GitHub</a>
+                <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn (Update Link)</a>
+                <button class="btn btn-ghost" onclick="copyEmail()">Copy Email</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Details Modal -->
+    <div id="modal" class="modal" onclick="closeModal(event)">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Zoha Seher · Built with clean HTML, CSS & JS</p>
+    </footer>
+
+    <script>
+        // Typing effect
+        const phrases = [
+            "Python & Flask backends.",
+            "Manifest V3 Chrome extensions.",
+            "applied AI & data pipelines.",
+            "reliable scraping & analytics tools."
+        ];
+        let pIdx = 0, cIdx = 0, deleting = false;
+        const typedEl = document.getElementById("typed-text");
+
+        function typeLoop() {
+            const current = phrases[pIdx];
+            typedEl.textContent = deleting ? current.slice(0, --cIdx) : current.slice(0, ++cIdx);
+            if (!deleting && cIdx === current.length) {
+                deleting = true;
+                setTimeout(typeLoop, 1400);
+                return;
+            }
+            if (deleting && cIdx === 0) {
+                deleting = false;
+                pIdx = (pIdx + 1) % phrases.length;
+            }
+            setTimeout(typeLoop, deleting ? 35 : 65);
+        }
+        typeLoop();
+
+        // Filter projects
+        const filterBtns = document.querySelectorAll(".filter-btn");
+        const cards = document.querySelectorAll(".project-card");
+        filterBtns.forEach(btn => {
+            btn.addEventListener("click", () => {
+                filterBtns.forEach(b => b.classList.remove("active"));
+                btn.classList.add("active");
+                const filter = btn.dataset.filter;
+                cards.forEach(card => {
+                    const cats = card.dataset.category;
+                    card.style.display = (filter === "all" || cats.includes(filter)) ? "flex" : "none";
+                });
+            });
+        });
+
+        // Copy Email Toast
+        const EMAIL = "zoha.seher@example.com"; // <-- Apna asli email yahan likhein
+        function copyEmail() {
+            navigator.clipboard.writeText(EMAIL).then(() => {
+                const toast = document.getElementById("toast");
+                toast.classList.add("show");
+                setTimeout(() => toast.classList.remove("show"), 2200);
+            });
+        }
+
+        // Project Details Modal
+        const details = {
+            marketplace: `
+                <h2>Marketplace Tracker — Architecture</h2>
+                <p><strong>Role:</strong> Solo Full-Stack Developer (Client Project)</p>
+                <p>Built to operate without restricted official e-commerce APIs using resilient DOM scraping with retry/polling logic.</p>
+                <ul>
+                    <li><strong>Data Accuracy:</strong> Explicitly tags metrics as <em>Exact</em> or <em>Estimate</em>, filters sponsored listings from median prices, and shows <em>Not available</em> rather than guessing.</li>
+                    <li><strong>Tracking:</strong> Logs Buy Box seller changes, fulfillment type (FBA/FBM/Amazon), and triggers background price-drop alerts.</li>
+                    <li><strong>Stack:</strong> Chrome Extension (Manifest V3), Python, Flask, SQLite, JSON-LD & Regex parsing.</li>
+                </ul>
+            `,
+            trendmatrix: `
+                <h2>TrendMatrix AI — Technical Highlights</h2>
+                <p><strong>Event:</strong> NASA Space Apps Challenge 2026</p>
+                <p>Analyzes 25 years (2001–2025) of daily NASA POWER observations across five environmental variables with interactive 3D globe visualization.</p>
+                <ul>
+                    <li><strong>Statistical Engine:</strong> Linear Regression, Mann-Kendall trend test, Sen's Slope, and Newey-West HAC standard errors.</li>
+                    <li><strong>Resilience:</strong> Includes offline cached fallbacks when live scientific APIs fail.</li>
+                    <li><strong>AI Layer:</strong> Optional Google Gemini API integration for plain-language trend explanations.</li>
+                </ul>
+                <a href="https://github.com/Zoha-Seher09/TrendMatrix-AI" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="margin-top:1rem;">Open GitHub Repository</a>
+            `
+        };
+
+        function openModal(key) {
+            document.getElementById("modal-body").innerHTML = details[key];
+            document.getElementById("modal").classList.add("open");
+        }
+        function closeModal(e) {
+            if (!e || e.target.id === "modal" || e.target.classList.contains("close-btn")) {
+                document.getElementById("modal").classList.remove("open");
+            }
+        }
+    </script>
+</body>
+</html>
