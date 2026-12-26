@@ -1,5 +1,5 @@
 # Hi, I'm Zoha 👋
-**Final-Year Software Engineering Student | Python/Flask Backend, Chrome Extensions & Applied AI**
+**SOFTWARE ENGINEERING STUDENT | PYTHON BACKEND & APPLIED AI**
 
 I build reliable backend APIs, data pipelines, and real-world automation tools with a strong focus on clean architecture and data accuracy. Available for **full-time remote engineering roles and contracts**.
 
